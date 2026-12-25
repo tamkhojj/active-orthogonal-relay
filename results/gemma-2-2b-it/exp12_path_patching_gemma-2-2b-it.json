@@ -1,0 +1,57 @@
+{
+  "model": "gemma-2-2b-it",
+  "peak": 11,
+  "basin": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "basin_downstream": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "e3_write_coeff_by_layer": {
+    "11": 0.44005,
+    "12": 0.4486,
+    "13": 0.36171,
+    "14": 0.38025,
+    "15": 0.51935,
+    "16": 0.63696,
+    "17": 0.96684,
+    "18": 2.12897,
+    "19": 1.48828,
+    "20": 1.41887
+  },
+  "induced_refusal": {
+    "RECEIVER_BASE": 2.0,
+    "PATCH_FULL": 97.3,
+    "PATCH_E3": 100.0,
+    "PATCH_NOT_E3": 2.7,
+    "PATCH_RAND": 1.3
+  },
+  "effect_over_base": {
+    "full": 95.3,
+    "e3": 98.0,
+    "not_e3": 0.7,
+    "rand": -0.7
+  },
+  "e3_vs_not_e3_gap_pp": 97.3,
+  "e3_vs_rand_gap_pp": 98.7,
+  "full_patch_off_distribution": false,
+  "verdict_e3_is_sufficient_carrier": true
+}
