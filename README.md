@@ -68,8 +68,9 @@ across seven models, while in-plane and random axes do not.
 and a covariance-matched random-split null (4.0–7.9×).</em>
 
 <p align="center">
-  <img src="figures/fig2_three_tier_funnel.png" width="49%" alt="Three-tier causal funnel isolating the refusal relay.">
-  <img src="figures/fig3_circuit_anatomy.png" width="49%" alt="Circuit anatomy of the orthogonal relay.">
+  <img src="figures/fig2_three_tier_funnel.png" width="80%" alt="Three-tier causal funnel isolating the refusal relay.">
+  <br><br>
+  <img src="figures/fig3_circuit_anatomy.png" width="80%" alt="Circuit anatomy of the orthogonal relay.">
 </p>
 
 ## Repository layout
@@ -198,5 +199,4 @@ fetched from the Hugging Face Hub; gated models require prior access and
 
 Released under the MIT License (see [`LICENSE`](LICENSE)). The code is intended as
 a white-box diagnostic for alignment research.
-# active-orthogonal-relay
 # active-orthogonal-relay
